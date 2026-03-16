@@ -1,5 +1,5 @@
 <html>
 <body>
-<h2>This is my MEC DevOps Page</h2>
-</body>
+<h2> this is my MEC DEVOPS page </h2>
 </html>
+</body>
